@@ -1,5 +1,5 @@
 {% set name = "marsilea" %}
-{% set version = "0.8.1" %}
+{% set version = "0.8.2" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/marsilea-{{ version }}.tar.gz
-  sha256: 9c717bbad18183e78bf912669b6743dfa4cfaa772687578b69af7d777dd53a61
+  sha256: 94960210ef45c5c017380fdbeaeb5064bab64ee172c80f3437a105ac57eb67d6
 
 build:
   noarch: python
